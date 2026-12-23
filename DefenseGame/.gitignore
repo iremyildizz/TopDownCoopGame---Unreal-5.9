@@ -1,0 +1,27 @@
+# Visual Studio / Rider / IDE files
+.vs/
+.vscode/
+.idea/
+*.sln
+*.slnx
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+*.vsidx
+.vsconfig
+
+# Unreal Engine generated folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# Compiled binaries / debug symbols
+*.obj
+*.pdb
+*.dll
+*.exe
