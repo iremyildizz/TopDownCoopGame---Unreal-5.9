@@ -41,7 +41,7 @@ public:
 
 	/** Update */
 	virtual void Tick(float DeltaSeconds) override;
-
+	 
 	/** Returns the camera component **/
 	UCameraComponent* GetTopDownCameraComponent() const { return TopDownCameraComponent.Get(); }
 
