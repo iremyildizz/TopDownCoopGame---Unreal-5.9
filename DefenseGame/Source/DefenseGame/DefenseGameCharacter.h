@@ -30,6 +30,9 @@ private:
 
 public:
 
+	UPROPERTY(VisibleAnywhere, BlueprintReadWrite, Category = "Combat") //blueprint setter
+	bool bHasSword = false;
+
 	/** Constructor */
 	ADefenseGameCharacter();
 
