@@ -1,0 +1,4 @@
+Fix the camera so we can see all of the map (or only where the characters are)
+
+Add attack animation
+-Auto attack when there is an attackable enemy 
